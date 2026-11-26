@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -99,7 +99,7 @@ AEM 内容人工智能搜索并不会取代您网站现有的搜索体验，而�
 | | 具有语义搜索功能的 Quick Search (v3) | AEM 内容人工智能搜索 |
 | --- | --- | --- |
 | 基础 | 现有的 Quick Search 核心组件，已升级至 v3 | 全新的独立组件，可直接调用内容人工智能 API |
-| 内容来源 | 已编入索引的现有网站内容，并针对语义匹配进行了增强 | 内容人工智能源（步骤 1a 或 1b） |
+| 内容源 | 已编入索引的现有网站内容，并针对语义匹配进行了增强 | 内容人工智能源（步骤 1a 或 1b） |
 | 生成式回答 | 否 — 仅提高现有结果列表的匹配质量 | 是 — 可选择提供由 AI 生成的摘要，并附带来源和免责声明 |
 | 最适用场景 | 已经使用快速搜索，并希望以更轻量的方式进行渐进式升级的网站 | 如果希望使用内容人工智能的完整功能（包括语义搜索、生成式搜索和自然语言搜索 (NLS)），建议使用此组件 |
 
@@ -124,9 +124,6 @@ AEM 内容人工智能搜索是一个 [!DNL AEM] 核心组件，访客可以通�
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->生成式搜索功能需要通过 AI SKU 单独购买。 请联系您的 Adobe 销售代表，为您的帐户启用此功能。
 
 ### 先决条件 {#gensearch-prerequisites}
 
